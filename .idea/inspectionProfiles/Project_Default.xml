@@ -1,0 +1,55 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="lxml" />
+          <option value="ijson" />
+          <option value="json_repair" />
+          <option value="openpyxl" />
+          <option value="aiohttp" />
+          <option value="requests" />
+          <option value="esprima" />
+          <option value="tree_sitter" />
+          <option value="tree_sitter_languages" />
+          <option value="tinycss2" />
+          <option value="pysrt" />
+          <option value="tomli" />
+          <option value="pyyaml" />
+          <option value="beautifulsoup4" />
+          <option value="unstructured" />
+          <option value="wikipedia" />
+          <option value="youtube-transcript-api" />
+          <option value="yt_dlp" />
+          <option value="fake_useragent" />
+          <option value="tqdm" />
+          <option value="mathml2latex" />
+          <option value="tiktoken" />
+          <option value="paddlepaddle" />
+          <option value="doclayout_yolo" />
+          <option value="PyMuPDF" />
+          <option value="paddleocr" />
+          <option value="paddlex" />
+          <option value="spacy" />
+          <option value="arxiv" />
+          <option value="google-api-python-client" />
+          <option value="google-auth-httplib2" />
+          <option value="google-auth-oauthlib" />
+          <option value="jinja2" />
+          <option value="exa-py" />
+          <option value="python-dotenv" />
+          <option value="google-search-results" />
+          <option value="pyowm" />
+          <option value="xmltodict" />
+          <option value="wikibase-rest-api-client" />
+          <option value="mediawikiapi" />
+          <option value="wolframalpha" />
+          <option value="yfinance" />
+          <option value="youtube_search" />
+          <option value="pinecone" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
